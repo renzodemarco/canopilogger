@@ -1,4 +1,4 @@
-import React from "react";
+import Hero from "../components/Hero/Hero";
 import Presentacion from "../components/Presentacion/Presentacion";
 import Servicios from "../components/Servicios/Servicios";
 import QuienesSomos from "../components/QuienesSomos/QuienesSomos";
@@ -9,6 +9,7 @@ function Inicio() {
   return (
     <>
       <main>
+        <Hero />
         <Presentacion />
         <Servicios />
         <QuienesSomos />

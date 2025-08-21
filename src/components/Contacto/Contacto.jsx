@@ -16,8 +16,8 @@ function Contacto() {
                 <img className="img-logo" src={logo} alt="logo Canopi"/>
             </div>
             <div className="right">
-                <h4>Contáctanos hoy</h4>
-                <p className="texto1">Escríbenos a:</p>
+                <h4>¡Contactanos hoy!</h4>
+                <p className="texto1">Escribinos a:</p>
                 <p className="texto2">canopilogger@gmail.com</p>
                 <div className="container-redes">
                     <a href='https://www.facebook.com/canopilogger' target="_blank" rel="noreferrer">
